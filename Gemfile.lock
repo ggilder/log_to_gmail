@@ -101,8 +101,32 @@ GEM
     nokogiri (1.19.5)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
+    nokogiri (1.19.5-aarch64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.5-aarch64-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.19.5-arm-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.5-arm-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.19.5-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.5-x86_64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.5-x86_64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.5-x86_64-linux-musl)
+      racc (~> 1.4)
     os (1.1.4)
     prism (2.1.0)
+    prism (2.1.0-aarch64-linux-gnu)
+    prism (2.1.0-aarch64-linux-musl)
+    prism (2.1.0-arm-linux-gnu)
+    prism (2.1.0-arm-linux-musl)
+    prism (2.1.0-arm64-darwin)
+    prism (2.1.0-x86_64-darwin)
+    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.1.0-x86_64-linux-musl)
     pry (0.15.2)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -135,7 +159,15 @@ GEM
     uri (1.1.2)
 
 PLATFORMS
+  aarch64-linux-gnu
+  aarch64-linux-musl
+  arm-linux-gnu
+  arm-linux-musl
+  arm64-darwin
   ruby
+  x86_64-darwin
+  x86_64-linux-gnu
+  x86_64-linux-musl
 
 DEPENDENCIES
   actionview
